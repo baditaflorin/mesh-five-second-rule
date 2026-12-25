@@ -184,7 +184,7 @@ export function Feature({ room, config }: Props) {
         >
           <div className="round-meta">
             <MeshStatusPill tone="neutral" dot>
-              Round {Math.max(1, turn.slotId)}
+              Prompt {(Math.abs(turn.slotId) % PROMPTS.length) + 1} of {PROMPTS.length}
             </MeshStatusPill>
             <MeshStatusPill tone={turn.msToNextTurn > 0 ? "warning" : "info"}>
               {turn.msToNextTurn > 0
